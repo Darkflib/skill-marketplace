@@ -107,6 +107,11 @@
       "name": "codex-review-plugin",
       "source": "./plugins/codex-review-plugin",
       "description": "Independent code review from the Codex CLI (a different model family), with every finding verified against the code and triaged before anything is fixed"
+    },
+    {
+      "name": "eol-check-plugin",
+      "source": "./plugins/eol-check-plugin",
+      "description": "End-of-life and support status of runtimes, OSes, databases, cloud services and devices from the endoflife.date API, with a stdlib lookup script for repo and fleet audits"
     }
   ]
 }
