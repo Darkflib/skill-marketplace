@@ -1,0 +1,5 @@
+{
+  "name": "eol-check-plugin",
+  "description": "End-of-life and support status of runtimes, OSes, databases, cloud services and devices from the endoflife.date API, with a stdlib lookup script for repo and fleet audits",
+  "version": "1.0.0"
+}
